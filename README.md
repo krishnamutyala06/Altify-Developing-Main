@@ -1,5 +1,49 @@
 # Hey IM BACK!
 
+## Table of Contents
+
+- [What's Changed](#whats-changed)
+- [About Altify-Developing-Main](#altify-developing-main)
+- [Getting Started](#getting-started)
+- [Installation](#installation)
+- [Features & Tools](#features--tools)
+- [Goals & Roadmap](#goals)
+- [Contributing](#contributing)
+- [Support](#support)
+- [License](#license)
+
+## Getting Started
+
+Altify-Developing-Main is a comprehensive collection of **200+ open-source hacking tools and bypassing utilities** available for free to the public. This project contains a diverse range of security tools developed for educational and authorized security testing purposes.
+
+### Prerequisites
+
+- Python 3.6+ (for Python-based tools)
+- Node.js (for JavaScript-based tools)
+- Internet connection for tool setup
+- Basic command-line knowledge
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Altify-Developing/Altify-Developing-Main.git
+   cd Altify-Developing-Main
+   ```
+
+2. **Navigate to the tool directory:**
+   ```bash
+   # Tools are organized by category and type
+   cd Tools/
+   ```
+
+3. **Follow the specific tool's README:**
+   Each tool has its own documentation with installation and usage instructions.
+
+### Quick Access
+
+All links don't work except [https://altify-developing-001.netlify.app](https://altify-developing-001.netlify.app) (I LOST ACCESS TO THE DOMAIN CUZ IM BROKE ASF)
+
 ## WHATS CHANGED!
 ### - All links dont work except https://altify-developing-001.netlify.app ( I LOST ACCESS TO THE DOMAIN CUZ IM BROKE ASF )
 ### - I made a new tool for people struggling with DMV tests all around the US, with 0 ads ( you can even download it and run it offline )
